@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SimpleX Network GmbH</title>
-<meta name="description" content="SimpleX Network GmbH sells SimpleX names at simplex.domains: one name for your SimpleX channel and contact address.">
+<meta name="description" content="SimpleX Network GmbH sells SimpleX names at simplex.domains: one name for your SimpleX channel and contact address, registered to a wallet only you hold.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F3FAFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000832" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://simplex-network.ch/">
 <meta property="og:site_name" content="SimpleX Network GmbH">
 <meta property="og:title" content="SimpleX Network GmbH">
-<meta property="og:description" content="SimpleX names: one name for your SimpleX channel and contact address, at simplex.domains.">
+<meta property="og:description" content="SimpleX Network GmbH sells SimpleX names at simplex.domains: one name for your SimpleX channel and contact address, registered to a wallet only you hold.">
 <meta property="og:image" content="https://simplex-network.ch/media/banner.jpg">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="360">
@@ -24,6 +24,7 @@
 <link rel="apple-touch-icon" href="media/simplex-app-icon-light.png">
 <link rel="preload" href="fonts/Manrope/Manrope-ExtraBold-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Manrope/Manrope-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Manrope/Manrope-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-Medium-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; }
   @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-SemiBold-latin.woff2") format("woff2"); font-weight: 600; font-display: swap; }
@@ -42,7 +43,6 @@
     --ink-soft: rgba(13, 27, 58, .651);
     --primary: #0053D0;
     --primary-ink: #ffffff;
-    --accent: #0197FF;
     --surface: #ffffff;
     --surface-line: rgba(0, 83, 208, .14);
     --shadow: 0 24px 60px rgba(6, 24, 70, .18);
@@ -58,7 +58,6 @@
       --ink-soft: rgba(234, 242, 255, .735);
       --primary: #70F0F9;
       --primary-ink: #041038;
-      --accent: #02C0FF;
       --surface: #0A1C44;
       --surface-line: rgba(112, 240, 249, .18);
       --shadow: 0 24px 60px rgba(0, 0, 0, .5);
@@ -70,7 +69,7 @@
   body { font: 500 17px/1.55 var(--body); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
   a { color: var(--primary); font-weight: 600; text-decoration: none; }
   a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
   .wrap { width: min(100% - 32px, 1080px); margin-inline: auto; }
 
   .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 88px; }
@@ -134,7 +133,7 @@
     <section class="hero">
       <p class="label">SimpleX Network GmbH</p>
       <h1>Your SimpleX name</h1>
-      <p class="lead">One name for your SimpleX channel and contact address, registered to a wallet only you hold.</p>
+      <p class="lead">We sell SimpleX names: one name for your SimpleX channel and contact address, registered to a wallet only you hold.</p>
       <a class="pill" href="https://simplex.domains">Claim your name at <span>simplex.domains<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"/><polygon points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"/></svg></span></a>
       <p class="app">Get the app at <a href="https://simplex.chat">simplex.chat</a></p>
     </section>
@@ -169,9 +168,9 @@
     </section>
     <nav aria-labelledby="follow">
       <h2 class="label" id="follow">Follow</h2>
-      <a rel="me" href="https://bsky.app/profile/simplex-network.ch">Bluesky</a>
-      <a rel="me" href="https://x.com/SimpleX_Network">X</a>
-      <a rel="me" href="https://njump.me/npub1f282yqnzxqzldse4sgnpd5t6scu2ccu8qe9j6snp8j0udk7xfugs8us03c">Nostr</a>
+      <a href="https://bsky.app/profile/simplex-network.ch">Bluesky</a>
+      <a href="https://x.com/SimpleX_Network">X</a>
+      <a href="https://njump.me/npub1f282yqnzxqzldse4sgnpd5t6scu2ccu8qe9j6snp8j0udk7xfugs8us03c">Nostr</a>
     </nav>
   </footer>
 </body>
