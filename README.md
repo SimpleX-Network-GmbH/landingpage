@@ -21,5 +21,6 @@ Profiles outside this repository reference these URLs, so their paths stay fixed
 |---|---|
 | `media/simplex-*` | simplex-chat/simplex-chat `media-logos/` at 56eaf12840 |
 | `media/banner.jpg` | supplied by the owner |
+| `favicon.svg` | `media/simplex-symbol-light.svg`, its left stroke white in a dark theme |
 | `fonts/Manrope/*.woff2` | simplex-chat/simplex.domains `fonts/Manrope/` at f41f1dfab1: Manrope 4.504, Latin subsets |
 | `fonts/Manrope/OFL.txt` | SIL Open Font License 1.1, from google/fonts `ofl/manrope/` |
