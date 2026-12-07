@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleX Network GmbH</title>
+<meta name="description" content="SimpleX Network GmbH sells SimpleX names at simplex.domains: one name for your SimpleX channel and contact address.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3FAFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000832" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simplex-network.ch/">
+<meta property="og:site_name" content="SimpleX Network GmbH">
+<meta property="og:title" content="SimpleX Network GmbH">
+<meta property="og:description" content="SimpleX names: one name for your SimpleX channel and contact address, at simplex.domains.">
+<meta property="og:image" content="https://simplex-network.ch/media/banner.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="360">
+<meta property="og:image:alt" content="Be free in your network">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SimpleX_Network">
+<link rel="canonical" href="https://simplex-network.ch/">
+<link rel="icon" href="media/simplex-symbol-light.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/simplex-app-icon-light.png">
+<link rel="preload" href="fonts/Manrope/Manrope-ExtraBold-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Manrope/Manrope-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-Medium-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-SemiBold-latin.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-ExtraBold-latin.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+  @font-face { font-family: "Manrope fallback"; src: local("Arial"), local("Liberation Sans"); font-weight: 400 500; size-adjust: 105.3%; ascent-override: 101.2%; descent-override: 28.5%; line-gap-override: 0%; }
+  @font-face { font-family: "Manrope fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 600 800; size-adjust: 100.8%; ascent-override: 105.8%; descent-override: 29.8%; line-gap-override: 0%; }
+
+  :root {
+    --body: "Manrope", "Manrope fallback", sans-serif;
+    --page-color: #F3FAFF;
+    --page-image:
+      radial-gradient(95% 62% at 85% 4%, oklch(0.90 0.07 255 / 0.45), transparent 62%),
+      radial-gradient(135% 108% at 50% 122%, oklch(0.92 0.075 255) 0%, oklch(0.965 0.035 253) 46%, oklch(0.995 0.008 250) 100%);
+    --heading: linear-gradient(to bottom, #53C1FF -50%, #0053D0 160%);
+    --ink: #0D1B3A;
+    --ink-soft: rgba(13, 27, 58, .651);
+    --primary: #0053D0;
+    --primary-ink: #ffffff;
+    --accent: #0197FF;
+    --surface: #ffffff;
+    --surface-line: rgba(0, 83, 208, .14);
+    --shadow: 0 24px 60px rgba(6, 24, 70, .18);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page-color: #000832;
+      --page-image:
+        radial-gradient(92% 62% at 82% -2%, oklch(0.44 0.135 256 / 0.38), transparent 60%),
+        radial-gradient(140% 118% at 50% -12%, oklch(0.30 0.105 258) 0%, oklch(0.19 0.088 260) 46%, oklch(0.135 0.075 263) 100%);
+      --heading: linear-gradient(to bottom, #70F0F9 0%, #70F0F9 33%, #50D8F1 100%);
+      --ink: #EAF2FF;
+      --ink-soft: rgba(234, 242, 255, .735);
+      --primary: #70F0F9;
+      --primary-ink: #041038;
+      --accent: #02C0FF;
+      --surface: #0A1C44;
+      --surface-line: rgba(112, 240, 249, .18);
+      --shadow: 0 24px 60px rgba(0, 0, 0, .5);
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { min-height: 100%; background-color: var(--page-color); background-image: var(--page-image); }
+  body { font: 500 17px/1.55 var(--body); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(100% - 32px, 1080px); margin-inline: auto; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 88px; }
+  .brand img { display: block; width: 152px; height: auto; }
+  .top nav { display: flex; gap: 24px; font-size: 15px; }
+
+  .banner { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: var(--shadow); }
+  .hero { padding: 56px 0 8px; text-align: center; }
+  .label { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+  h1 { margin-top: 12px; padding-bottom: .06em; font: 800 clamp(36px, 6vw, 60px)/1.05 var(--body); letter-spacing: -.03em; text-wrap: balance;
+    background: var(--heading); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+  .lead { max-width: 36ch; margin: 18px auto 0; font-size: clamp(18px, 2vw, 21px); color: var(--ink-soft); text-wrap: balance; }
+  .pill { display: inline-block; margin-top: 32px; padding: 15px 32px; border-radius: 999px; background: var(--primary); color: var(--primary-ink); line-height: 1.5;
+    text-wrap: balance; }
+  .pill:hover { text-decoration: none; filter: brightness(1.06); }
+  .pill span { white-space: nowrap; }
+  .pill svg { width: 15px; height: 15px; margin-left: 10px; vertical-align: -1px; fill: currentColor; }
+  .app { margin-top: 18px; font-size: 15px; color: var(--ink-soft); }
+
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 64px; }
+  .card { padding: 24px 26px; border: 1px solid var(--surface-line); border-radius: 20px; background: var(--surface); }
+  .card h2 { font: 800 20px/1.2 var(--body); letter-spacing: -.01em; }
+  .card p { margin-top: 8px; font-size: 16px; color: var(--ink-soft); }
+
+  footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 48px; margin-top: 80px; padding: 40px 0 56px; border-top: 1px solid var(--surface-line);
+    font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+  footer .label { margin-bottom: 10px; }
+  footer address { font-style: normal; }
+  footer nav { display: flex; flex-direction: column; align-items: flex-start; }
+
+  @media (max-width: 760px) {
+    .facts { grid-template-columns: minmax(0, 1fr); margin-top: 48px; }
+  }
+  @media (max-width: 520px) {
+    .top { height: 64px; }
+    .brand img { width: 120px; }
+    .top .store { display: none; }
+    .banner { aspect-ratio: 2 / 1; object-fit: cover; border-radius: 18px; }
+    .hero { padding-top: 40px; }
+    .pill { width: 100%; padding-inline: 20px; font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="SimpleX Network GmbH">
+      <picture>
+        <source srcset="media/simplex-logo-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="media/simplex-logo-light.png" alt="SimpleX" width="768" height="189">
+      </picture>
+    </a>
+    <nav aria-label="Site">
+      <a class="store" href="https://simplex.domains">simplex.domains</a>
+      <a href="#impressum">Impressum</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <img class="banner" src="media/banner.jpg" alt="Be free in your network" width="1080" height="360">
+
+    <section class="hero">
+      <p class="label">SimpleX Network GmbH</p>
+      <h1>Your SimpleX name</h1>
+      <p class="lead">One name for your SimpleX channel and contact address, registered to a wallet only you hold.</p>
+      <a class="pill" href="https://simplex.domains">Claim your name at <span>simplex.domains<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"/><polygon points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"/></svg></span></a>
+      <p class="app">Get the app at <a href="https://simplex.chat">simplex.chat</a></p>
+    </section>
+
+    <section class="facts" aria-label="SimpleX names">
+      <div class="card">
+        <h2>One name</h2>
+        <p>For your channel, business or contact address in SimpleX Network.</p>
+      </div>
+      <div class="card">
+        <h2>Your key</h2>
+        <p>Changing the name's record and transferring the name require your key.</p>
+      </div>
+      <div class="card">
+        <h2>Your payment</h2>
+        <p>Card, Bitcoin or Monero, or a prepaid code.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap">
+    <section id="impressum">
+      <h2 class="label">Impressum</h2>
+      <address>
+        SimpleX Network GmbH<br>
+        Aargauerstrasse 90/6<br>
+        8048 Zürich<br>
+        Switzerland<br>
+        <a href="mailto:info@simplex-network.ch">info@simplex-network.ch</a>
+      </address>
+    </section>
+    <nav aria-labelledby="follow">
+      <h2 class="label" id="follow">Follow</h2>
+      <a rel="me" href="https://bsky.app/profile/simplex-network.ch">Bluesky</a>
+      <a rel="me" href="https://x.com/SimpleX_Network">X</a>
+      <a rel="me" href="https://njump.me/npub1f282yqnzxqzldse4sgnpd5t6scu2ccu8qe9j6snp8j0udk7xfugs8us03c">Nostr</a>
+    </nav>
+  </footer>
+</body>
+</html>
