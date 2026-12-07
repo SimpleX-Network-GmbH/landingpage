@@ -73,7 +73,7 @@
   html { min-height: 100%; background-color: var(--page-color); background-image: var(--page-image); }
   body { font: 500 17px/1.55 var(--body); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
   a { color: var(--primary); font-weight: 600; text-decoration: none; }
-  a:hover, .app a, address a { text-decoration: underline; text-underline-offset: 3px; }
+  a:hover, p a, address a { text-decoration: underline; text-underline-offset: 3px; }
   :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
   .wrap { width: min(100% - 32px, 1080px); margin-inline: auto; }
 
@@ -105,6 +105,7 @@
     font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
   footer .label { margin-bottom: 10px; }
   footer address { font-style: normal; }
+  footer p { max-width: 24em; }
   footer nav { display: flex; flex-direction: column; align-items: flex-start; }
 
   @media (max-width: 760px) {
@@ -174,6 +175,10 @@
         Switzerland<br>
         <a href="mailto:info@simplex-network.ch">info@simplex-network.ch</a>
       </address>
+    </section>
+    <section id="privacy">
+      <h2 class="label">Privacy</h2>
+      <p>This site sets no cookies, runs no scripts and loads nothing from other sites. GitHub, which hosts it, logs and stores visitors' IP addresses for security purposes (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>).</p>
     </section>
     <nav aria-labelledby="follow">
       <h2 class="label" id="follow">Follow</h2>
