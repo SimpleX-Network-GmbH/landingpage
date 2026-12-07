@@ -47,8 +47,10 @@
     --surface: #ffffff;
     --surface-line: rgba(0, 83, 208, .14);
     --shadow: 0 24px 60px rgba(6, 24, 70, .18);
+    --logo-light: block;
+    --logo-dark: none;
   }
-  @media (prefers-color-scheme: dark) {
+  @media screen and (prefers-color-scheme: dark) {
     :root {
       --page-color: #000832;
       --page-image:
@@ -62,6 +64,8 @@
       --surface: #0A1C44;
       --surface-line: rgba(112, 240, 249, .18);
       --shadow: 0 24px 60px rgba(0, 0, 0, .5);
+      --logo-light: none;
+      --logo-dark: block;
     }
   }
 
@@ -74,7 +78,9 @@
   .wrap { width: min(100% - 32px, 1080px); margin-inline: auto; }
 
   .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 88px; }
-  .brand img { display: block; width: 152px; height: auto; }
+  .brand img { width: 152px; height: auto; }
+  .logo-light { display: var(--logo-light); }
+  .logo-dark { display: var(--logo-dark); }
   .top nav { display: flex; gap: 24px; font-size: 15px; }
 
   .banner { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: var(--shadow); }
@@ -112,15 +118,17 @@
     .hero { padding-top: 40px; }
     .pill { width: 100%; padding-inline: 20px; font-size: 16px; }
   }
+  @media print {
+    h1 { background: none; -webkit-text-fill-color: currentColor; color: var(--primary); }
+    .pill { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
 <body>
   <header class="top wrap">
     <a class="brand" href="./" aria-label="SimpleX Network GmbH">
-      <picture>
-        <source srcset="media/simplex-logo-dark.png" media="(prefers-color-scheme: dark)">
-        <img src="media/simplex-logo-light.png" alt="SimpleX" width="768" height="189">
-      </picture>
+      <img class="logo-light" src="media/simplex-logo-light.png" alt="SimpleX" width="768" height="189">
+      <img class="logo-dark" src="media/simplex-logo-dark.png" alt="SimpleX" width="768" height="190">
     </a>
     <nav aria-label="Site">
       <a class="store" href="https://simplex.domains">simplex.domains</a>
