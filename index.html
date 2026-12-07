@@ -29,8 +29,9 @@
   @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-Medium-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; }
   @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-SemiBold-latin.woff2") format("woff2"); font-weight: 600; font-display: swap; }
   @font-face { font-family: "Manrope"; src: url("fonts/Manrope/Manrope-ExtraBold-latin.woff2") format("woff2"); font-weight: 800; font-display: swap; }
-  @font-face { font-family: "Manrope fallback"; src: local("Arial"), local("Liberation Sans"); font-weight: 400 500; size-adjust: 105.3%; ascent-override: 101.2%; descent-override: 28.5%; line-gap-override: 0%; }
-  @font-face { font-family: "Manrope fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 600 800; size-adjust: 100.8%; ascent-override: 105.8%; descent-override: 29.8%; line-gap-override: 0%; }
+  @font-face { font-family: "Manrope fallback"; src: local("Arial"), local("Liberation Sans"); font-weight: 400 500; size-adjust: 103.6%; ascent-override: 101.2%; descent-override: 28.5%; line-gap-override: 0%; }
+  @font-face { font-family: "Manrope fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 600; size-adjust: 98.5%; ascent-override: 105.8%; descent-override: 29.8%; line-gap-override: 0%; }
+  @font-face { font-family: "Manrope fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 800; size-adjust: 102%; ascent-override: 105.8%; descent-override: 29.8%; line-gap-override: 0%; }
 
   :root {
     --body: "Manrope", "Manrope fallback", sans-serif;
@@ -81,7 +82,7 @@
   .label { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
   h1 { margin-top: 12px; padding-bottom: .1em; font: 800 clamp(36px, 6vw, 60px)/1.05 var(--body); letter-spacing: -.03em; text-wrap: balance;
     background: var(--heading); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
-  .lead { max-width: 36ch; margin: 18px auto 0; font-size: clamp(18px, 2vw, 21px); color: var(--ink-soft); text-wrap: balance; }
+  .lead { max-width: 22.5em; margin: 18px auto 0; font-size: clamp(18px, 2vw, 21px); color: var(--ink-soft); text-wrap: balance; }
   .pill { display: inline-block; margin-top: 32px; padding: 15px 32px; border-radius: 999px; background: var(--primary); color: var(--primary-ink); line-height: 1.5;
     text-wrap: balance; }
   .pill:hover { text-decoration: none; filter: brightness(1.06); }
