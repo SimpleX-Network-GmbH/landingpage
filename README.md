@@ -4,19 +4,22 @@ The site of SimpleX Network GmbH, published by GitHub Pages from `main`, `/ (roo
 
 ## Public URLs
 
-Profiles outside this repository reference these URLs, so their paths and contents stay fixed.
+Profiles outside this repository reference these URLs, so their paths stay fixed.
 
 | URL | Referenced by |
 |---|---|
+| `/` | nostr profile, `website` |
 | `/media/simplex-app-icon-dark.png` | nostr profile, `picture` |
 | `/media/banner.jpg` | nostr profile, `banner` |
 | `/.well-known/nostr.json` | nostr profile, `nip05` `_@simplex-network.ch` |
 
-`.well-known/nostr.json` contains the profile's public key and the relays of its relay list (kind 10002); a change of either is repeated there. `.nojekyll` keeps `.well-known/` published.
+`.well-known/nostr.json` contains the profile's public key and the relays of its relay list (kind 10002); a change of either is repeated there. With `.nojekyll`, GitHub Pages publishes the branch without Jekyll, which skips paths that start with `.`, so `.well-known/` is published.
 
 ## Sources
 
 | Path | Source |
 |---|---|
 | `media/simplex-*` | simplex-chat `media-logos/` at 56eaf12840 |
-| `fonts/Manrope/` | Manrope 4.504, Latin subsets, SIL Open Font License 1.1 (`OFL.txt`) |
+| `media/banner.jpg` | supplied by the owner |
+| `fonts/Manrope/*.woff2` | simplex-chat/simplex.domains `fonts/Manrope/` at f41f1dfab1: Manrope 4.504, Latin subsets |
+| `fonts/Manrope/OFL.txt` | SIL Open Font License 1.1, from google/fonts `ofl/manrope/` |
