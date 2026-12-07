@@ -75,6 +75,7 @@
   a { color: var(--primary); font-weight: 600; text-decoration: none; }
   a:hover, p a, address a { text-decoration: underline; text-underline-offset: 3px; }
   :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+  p a:focus-visible { outline-offset: 0; }
   .wrap { width: min(100% - 32px, 1080px); margin-inline: auto; }
 
   .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 88px; }
@@ -179,7 +180,8 @@
     </section>
     <section id="privacy">
       <h2 class="label">Privacy</h2>
-      <p>This site sets no cookies, runs no scripts and loads nothing from other sites. GitHub, which hosts it, logs and stores visitors' IP addresses for security purposes (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>).</p>
+      <p>This site sets no cookies, runs no scripts and loads nothing from other sites. GitHub, which hosts it, logs and stores visitors' IP addresses for security purposes.</p>
+      <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
     </section>
     <nav aria-labelledby="follow">
       <h2 class="label" id="follow">Follow</h2>
